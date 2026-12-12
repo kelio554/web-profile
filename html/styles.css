@@ -1,0 +1,48 @@
+body {
+    background-color: #1E1E1E;
+    color: #FFFFFF;
+}
+.profile {
+    width: 100%;
+    margin: 10px auto;
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.profile .profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    z-index: 1;
+    display: block;
+    margin-top: -100px;
+}
+.profile .banner-image {
+    width: 750px;
+    height: 200px;
+    height: auto;
+    margin-top: 0%;
+    z-index: -1;
+    border-radius: 10px;
+}
+.profile p {
+    font-size: 24px;
+    margin: 0;
+    
+}
+.contag {
+    gap: 10px;
+
+}
+.contag-title {
+    font-size: 24px;
+}
+.contag img{
+    width: 35px;
+    height: 35px;
+    margin-top: -25px;
+    margin-left: 10px;
+}
